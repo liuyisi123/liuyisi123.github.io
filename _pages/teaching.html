@@ -3,6 +3,7 @@ layout: archive
 title: "Teaching"
 permalink: /teaching/
 author_profile: true
+academic_subpage: true
 ---
 
 {% include base_path %}
@@ -12,10 +13,8 @@ author_profile: true
     <div class="teaching-item">
       <h2><a href="{{ post.url }}">{{ post.title }}</a></h2>
       
-      <!-- Ensure proper excerpt formatting -->
-      <p>{{ post.excerpt | strip_html | truncatewords: 40 }}</p> <!-- Adjust word limit as needed -->
-      
-      <a href="{{ post.url }}">Read More</a>
+      <p class="archive-detail">{{ post.venue }}</p>
+      <p>{{ post.excerpt | markdownify | split: '</h2>' | last | strip_html | strip | truncatewords: 35 }}</p>
     </div>
   {% endfor %}
 </div>

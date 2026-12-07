@@ -3,10 +3,11 @@ layout: archive
 title: "Publications"
 permalink: /publications/
 author_profile: true
+academic_subpage: true
 ---
 
 {% if site.author.googlescholar %}
-  <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
+  <div class="wordwrap"><a href="{{ site.author.googlescholar | escape }}"><i class="ai ai-google-scholar" aria-hidden="true"></i> Google Scholar profile</a></div>
 {% endif %}
 
 {% include base_path %}
@@ -21,7 +22,7 @@ author_profile: true
         {% continue %}
       {% endif %}
       {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
+        <h2>{{ category[1].title }}</h2>
         {% assign title_shown = true %}
       {% endunless %}
       {% assign publication_counter = publication_counter | plus: 1 %}
@@ -30,8 +31,8 @@ author_profile: true
   {% endfor %}
 {% else %}
   {% assign filter_years = "" %}
-  <div class="publication-filter" aria-label="Filter publications by year">
-    <button type="button" class="is-active" data-publication-filter="all">All <span>{{ site.publications | size }}</span></button>
+  <div class="publication-filter" role="group" aria-label="Filter publications by year">
+    <button type="button" class="is-active" aria-pressed="true" data-publication-filter="all">All <span>{{ site.publications | size }}</span></button>
     {% for post in site.publications reversed %}
       {% assign post_year = post.date | default: "1900-01-01" | date: "%Y" %}
       {% assign year_token = post_year | append: "," %}
@@ -43,7 +44,7 @@ author_profile: true
             {% assign year_count = year_count | plus: 1 %}
           {% endif %}
         {% endfor %}
-        <button type="button" data-publication-filter="{{ post_year }}">{{ post_year }} <span>{{ year_count }}</span></button>
+        <button type="button" aria-pressed="false" data-publication-filter="{{ post_year }}">{{ post_year }} <span>{{ year_count }}</span></button>
         {% assign filter_years = filter_years | append: year_token %}
       {% endunless %}
     {% endfor %}
@@ -59,7 +60,7 @@ author_profile: true
       {% endunless %}
       {% assign current_year = post_year %}
       <div class="publication-year-section" data-publication-year="{{ current_year }}">
-        <h2 class="publication-year">{{ current_year }}</h2><hr />
+        <h2 class="publication-year">{{ current_year }}</h2>
     {% endif %}
     {% include archive-single.html publication_number=forloop.index %}
     {% if forloop.last %}
@@ -79,6 +80,7 @@ author_profile: true
 
           buttons.forEach(function (item) {
             item.classList.toggle('is-active', item === button);
+            item.setAttribute('aria-pressed', String(item === button));
           });
 
           sections.forEach(function (section) {
