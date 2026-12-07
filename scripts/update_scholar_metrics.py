@@ -22,6 +22,7 @@ except ImportError:
 
 import urllib.error
 import urllib.request
+from urllib.parse import urlencode
 
 REQUEST_ERRORS = (OSError,) if requests is None else (OSError, requests.RequestException)
 REFRESH_ERRORS = (RuntimeError, TimeoutError, ValueError) + REQUEST_ERRORS
@@ -112,6 +113,43 @@ def parse_metrics(html: str) -> dict[str, int | str]:
     return metrics
 
 
+def parse_scholar_api(payload: dict) -> dict[str, int | str]:
+    if "error" in payload:
+        raise RuntimeError("Scholar API returned an error.")
+    fields = {"citations": "citedby", "h_index": "hindex", "i10_index": "i10index"}
+    metrics = {}
+    table = payload.get("cited_by", {}).get("table", [])
+    for row in table:
+        for source, target in fields.items():
+            value = row.get(source, {}).get("all")
+            if type(value) is int and value >= 0:
+                metrics[target] = value
+    if set(metrics) != set(fields.values()):
+        raise RuntimeError("Scholar API did not return all three metrics.")
+    metrics["name"] = payload.get("author", {}).get("name") or DEFAULT_NAME
+    return metrics
+
+
+def fetch_scholar_api() -> dict[str, int | str]:
+    key = os.environ.get("SERPAPI_API_KEY")
+    if not key:
+        raise RuntimeError("SERPAPI_API_KEY is required for the GitHub-hosted refresh.")
+    query = urlencode({
+        "engine": "google_scholar_author",
+        "author_id": SCHOLAR_ID,
+        "hl": "en",
+        "api_key": key,
+    })
+    try:
+        with urllib.request.urlopen("https://serpapi.com/search.json?" + query, timeout=30) as response:
+            payload = json.load(response)
+    except urllib.error.HTTPError as exc:
+        raise RuntimeError(f"Scholar API request failed (HTTP {exc.code}).") from None
+    except (OSError, ValueError):
+        raise RuntimeError("Scholar API response could not be read.") from None
+    return parse_scholar_api(payload)
+
+
 def write_json(path: Path, data: dict[str, int | str]) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
@@ -119,7 +157,10 @@ def write_json(path: Path, data: dict[str, int | str]) -> None:
 
 def main() -> int:
     try:
-        scraped = parse_metrics(fetch_profile())
+        if os.environ.get("SCHOLAR_BACKEND") == "serpapi":
+            scraped = fetch_scholar_api()
+        else:
+            scraped = parse_metrics(fetch_profile())
     except REFRESH_ERRORS as exc:
         print(f"Could not refresh Google Scholar metrics: {exc}", file=sys.stderr)
         return 1

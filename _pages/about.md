@@ -1,14 +1,15 @@
 ---
 permalink: /
-title: ""
+title: "Jian Liu"
+layout: academic-home
 excerpt: "Jian Liu is a Postdoctoral Fellow at The Chinese University of Hong Kong."
-author_profile: true
+author_profile: false
 redirect_from:
   - /main/
   - /main.html
 ---
 
-# 🧭 About Me
+## About Me
 
 <div class="about-summary" markdown="1">
 
@@ -20,77 +21,7 @@ To date, I have published research papers as first author, co-first author, or c
 
 </div>
 
-<div class="scholar-profile" data-metrics-src="/google-scholar-stats/gs_data.json">
-  <div class="scholar-badges" aria-label="Google Scholar metrics">
-    <a class="scholar-badge scholar-badge--citations" href="https://scholar.google.com/citations?user=IU9omVgAAAAJ&hl=en" data-scholar-citations>Citations: loading</a>
-    <a class="scholar-badge scholar-badge--hindex" href="https://scholar.google.com/citations?user=IU9omVgAAAAJ&hl=en" data-scholar-hindex>h-index: loading</a>
-    <a class="scholar-badge scholar-badge--i10" href="https://scholar.google.com/citations?user=IU9omVgAAAAJ&hl=en" data-scholar-i10 hidden>i10-index: loading</a>
-  </div>
-</div>
-
-<script>
-  document.addEventListener('DOMContentLoaded', function () {
-    var container = document.querySelector('.scholar-profile[data-metrics-src]');
-    if (!container || !window.fetch) return;
-
-    function loadMetrics(url) {
-      return fetch(url, { cache: 'no-store' }).then(function (response) {
-        if (!response.ok) throw new Error('Could not load Google Scholar metrics');
-        return response.json();
-      });
-    }
-
-    // Workflow commits do not trigger a branch-based GitHub Pages rebuild.
-    var latestMetrics = 'https://raw.githubusercontent.com/liuyisi123/liuyisi123.github.io/master/google-scholar-stats/gs_data.json';
-    loadMetrics(latestMetrics)
-      .catch(function () { return loadMetrics(container.getAttribute('data-metrics-src')); })
-      .then(function (metrics) {
-        if (!metrics) return;
-        var citations = container.querySelector('[data-scholar-citations]');
-        var hindex = container.querySelector('[data-scholar-hindex]');
-        var i10 = container.querySelector('[data-scholar-i10]');
-        var citedby = metrics.citedby ?? metrics.citations;
-        var hIndexValue = metrics.hindex ?? metrics.hIndex;
-        var i10Value = metrics.i10index ?? metrics.i10Index;
-        if (citations && citedby != null) citations.textContent = 'Citations: ' + citedby;
-        if (hindex && hIndexValue != null) hindex.textContent = 'h-index: ' + hIndexValue;
-        if (i10 && i10Value != null) {
-          i10.textContent = 'i10-index: ' + i10Value;
-          i10.hidden = false;
-        }
-      })
-      .catch(function () {});
-  });
-</script>
-
-<nav class="home-anchor-nav" aria-label="Homepage sections">
-  <a href="#education">Education</a>
-  <a href="#research-interests">Research</a>
-  <a href="#news">News</a>
-  <a href="#awards--honors">Awards</a>
-  <a href="#selected-publications">Publications</a>
-  <a href="#resources">Resources</a>
-  <a href="#contact-information">Contact</a>
-</nav>
-
-## 🎓 Education
-
-<div class="education-timeline">
-  <div>
-    <time>2022 - 2025</time>
-    <p><strong>Ph.D. in Electronic Information</strong>, Fudan University<br><span>Advisor: Prof. Cuiwei Yang</span></p>
-  </div>
-  <div>
-    <time>2019 - 2022</time>
-    <p><strong>M.S. in Instrumentation Science and Technology</strong>, Southeast University<br><span>Advisors: Prof. Chengyu Liu and Prof. Alan Murray</span></p>
-  </div>
-  <div>
-    <time>2015 - 2019</time>
-    <p><strong>B.S. in Measurement and Control Technology and Instrumentation</strong>, Yanshan University<br><span>Advisor: Prof. Yantao Zhao</span></p>
-  </div>
-</div>
-
-## 🔬 Research Interests
+## Research Interests
 
 <div class="interest-list">
   <span>General medical AI and interpretable healthcare systems</span>
@@ -99,11 +30,11 @@ To date, I have published research papers as first author, co-first author, or c
   <span>Edge intelligence, model compression, and healthcare IoT deployment</span>
 </div>
 
-## 📰 News
+## News
 
-- **Jul. 2026**: 🎉🎉🎉 Our work *Why Specialist Models Still Matter: A Heterogeneous Multi-Agent Paradigm for Medical Artificial Intelligence* was accepted by *ICML 2026*.
-- **Jun. 2026**: 🎉🎉🎉 *Thinking like Clinicians: Ranking-based Multi-instance Learning for PPG-based Hemodynamic Fluctuation Detection* was published in *Pattern Recognition*.
-- **May 2026**: 🎉🎉🎉 Our paper *Edge-Intelligent Cross-Platform Architecture for Knowledge-Intensive Arterial Blood Pressure Inference in Distributed Healthcare IoT Networks* was published in *Expert Systems with Applications*.
+- **Jul. 2026**: Our work *Why Specialist Models Still Matter: A Heterogeneous Multi-Agent Paradigm for Medical Artificial Intelligence* was accepted by *ICML 2026*.
+- **Jun. 2026**: *Thinking like Clinicians: Ranking-based Multi-instance Learning for PPG-based Hemodynamic Fluctuation Detection* was published in *Pattern Recognition*.
+- **May 2026**: Our paper *Edge-Intelligent Cross-Platform Architecture for Knowledge-Intensive Arterial Blood Pressure Inference in Distributed Healthcare IoT Networks* was published in *Expert Systems with Applications*.
 - **May 2026**: *Bridging the Gap Between Computer Vision and Bioelectrical Signal Analysis* was published in *Information Fusion*.
 - **Feb. 2026**: *An Ultra-Efficient Edge-Based Wearable System for Real-Time and Remote Blood Pressure Monitoring* was published in *Engineering Applications of Artificial Intelligence*.
 - **Feb. 2026**: *Exploring an Adaptive Framework for Accurate Personalized Cuff-Less Blood Pressure Tracking* was published in *IEEE Transactions on Instrumentation and Measurement*.
@@ -125,21 +56,7 @@ To date, I have published research papers as first author, co-first author, or c
   </ul>
 </details>
 
-## 🏅 Honors and Awards
-
-<ul class="awards-list">
-  <li><time>2025</time> Fudan University Titled Scholarship, sole recipient in school.</li>
-  <li><time>2025 / 2019</time> Outstanding Graduate, Fudan University / Hebei Province / Yanshan University.</li>
-  <li><time>2024-2025</time> Academic Scholarship, 1st/2nd Class, Fudan University.</li>
-  <li><time>2024</time> Third Prize, China Postgraduate Artificial Intelligence Innovation Competition.</li>
-  <li><time>2021 / 2023</time> First/Second Prize, National University Student Biomedical Engineering Innovation Design Competition.</li>
-  <li><time>2024 / 2019</time> Outstanding Youth League Member, Fudan University / Yanshan University.</li>
-  <li><time>2022</time> Outstanding Communist Party Member, Southeast University.</li>
-  <li><time>2019-2021</time> Second Class Academic Scholarship, Southeast University, consecutive years.</li>
-  <li><time>2016-2018</time> Outstanding Student / Class Leader, Yanshan University.</li>
-</ul>
-
-## 📘 Selected Publications
+## Selected Publications
 
 <div class="publication-theme">
   <h3>General Medical AI and Interpretable Healthcare</h3>
@@ -308,7 +225,38 @@ Qihan Hu, Daomiao Wang, Hong Wu, **Jian Liu**, and Cuiwei Yang.<br>
 
 <p class="publication-cta"><a href="/publications/">Full publication list</a></p>
 
-## 🔗 Resources
+## Education
+
+<div class="education-timeline">
+  <div>
+    <time>2022 - 2025</time>
+    <p><strong>Ph.D. in Electronic Information</strong>, Fudan University<br><span>Advisor: Prof. Cuiwei Yang</span></p>
+  </div>
+  <div>
+    <time>2019 - 2022</time>
+    <p><strong>M.S. in Instrumentation Science and Technology</strong>, Southeast University<br><span>Advisors: Prof. Chengyu Liu and Prof. Alan Murray</span></p>
+  </div>
+  <div>
+    <time>2015 - 2019</time>
+    <p><strong>B.S. in Measurement and Control Technology and Instrumentation</strong>, Yanshan University<br><span>Advisor: Prof. Yantao Zhao</span></p>
+  </div>
+</div>
+
+## Honors and Awards
+
+<ul class="awards-list">
+  <li><time>2025</time> Fudan University Titled Scholarship, sole recipient in school.</li>
+  <li><time>2025 / 2019</time> Outstanding Graduate, Fudan University / Hebei Province / Yanshan University.</li>
+  <li><time>2024-2025</time> Academic Scholarship, 1st/2nd Class, Fudan University.</li>
+  <li><time>2024</time> Third Prize, China Postgraduate Artificial Intelligence Innovation Competition.</li>
+  <li><time>2021 / 2023</time> First/Second Prize, National University Student Biomedical Engineering Innovation Design Competition.</li>
+  <li><time>2024 / 2019</time> Outstanding Youth League Member, Fudan University / Yanshan University.</li>
+  <li><time>2022</time> Outstanding Communist Party Member, Southeast University.</li>
+  <li><time>2019-2021</time> Second Class Academic Scholarship, Southeast University, consecutive years.</li>
+  <li><time>2016-2018</time> Outstanding Student / Class Leader, Yanshan University.</li>
+</ul>
+
+## Resources
 
 <div class="resource-grid">
   <a class="resource-card" href="https://github.com/liuyisi123/LSMOE"><strong>LSMOE</strong><span>Time-series multitask learning and personalized hemodynamic parameter estimation.</span></a>
@@ -316,11 +264,11 @@ Qihan Hu, Daomiao Wang, Hong Wu, **Jian Liu**, and Cuiwei Yang.<br>
   <a class="resource-card" href="https://github.com/liuyisi123/FACT-Net"><strong>FACT-Net</strong><span>ABP signal reconstruction with source code and circuit materials.</span></a>
 </div>
 
-## 📚 Teaching Experience
+## Teaching Experience
 
 - **Autumn 2023**: Teaching assistant, *Medical Electronic Instrumentation*, chaired by Prof. Cuiwei Yang.
 
-## 📫 Contact Information
+## Contact Information
 
 - **Email**: [jianliu@cuhk.edu.hk](mailto:jianliu@cuhk.edu.hk)
 - **Address**: The Chinese University of Hong Kong, Shatin, New Territories, Hong Kong SAR, China

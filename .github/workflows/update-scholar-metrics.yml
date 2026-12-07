@@ -2,29 +2,50 @@ name: Update Scholar Metrics
 
 on:
   workflow_dispatch:
+  schedule:
+    - cron: "17 2 * * *"
 
 permissions:
   contents: write
 
+concurrency:
+  group: scholar-metrics
+  cancel-in-progress: false
+
 jobs:
   update-scholar-metrics:
     runs-on: ubuntu-latest
+    env:
+      SCHOLAR_BACKEND: serpapi
+      SERPAPI_API_KEY: ${{ secrets.SERPAPI_API_KEY }}
     steps:
+      - name: Check backend configuration
+        id: configuration
+        shell: bash
+        run: |
+          if [ -z "$SERPAPI_API_KEY" ]; then
+            echo "::notice::Set the SERPAPI_API_KEY Actions secret to enable hosted refresh. Keeping the last verified Scholar metrics."
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Check out repository
+        if: steps.configuration.outputs.ready == 'true'
         uses: actions/checkout@v4
 
       - name: Set up Python
+        if: steps.configuration.outputs.ready == 'true'
         uses: actions/setup-python@v5
         with:
-          python-version: "3.x"
-
-      - name: Install crawler dependencies
-        run: pip install -r scripts/requirements-scholar.txt
+          python-version: "3.12"
 
       - name: Refresh metrics
+        if: steps.configuration.outputs.ready == 'true'
         run: python scripts/update_scholar_metrics.py
 
       - name: Commit updated metrics
+        if: steps.configuration.outputs.ready == 'true'
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: "Update Google Scholar metrics"

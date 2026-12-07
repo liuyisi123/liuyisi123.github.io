@@ -1,0 +1,34 @@
+---
+layout: default
+---
+{% assign profile = site.author %}
+<main id="main" class="academic-home">
+  <aside class="academic-profile" aria-label="Profile">
+    <img class="academic-profile__photo" src="{{ profile.avatar | prepend: '/images/' | relative_url }}" alt="{{ profile.name }}" width="176" height="176">
+    <h1>{{ profile.name }} <span lang="zh-Hans">刘建</span></h1>
+    <p>Postdoctoral Fellow<br><a href="https://www.cuhk.edu.hk/">The Chinese University of Hong Kong</a></p>
+    <p class="academic-profile__location">{{ profile.location }}</p>
+    <ul class="academic-profile__links">
+      <li><a href="mailto:{{ profile.email }}">Email</a></li>
+      <li><a href="{{ profile.googlescholar | escape }}">Google Scholar</a></li>
+      <li><a href="{{ profile.orcid | replace: 'http:', 'https:' }}">ORCID</a></li>
+      <li><a href="https://github.com/{{ profile.github }}">GitHub</a></li>
+      <li><a href="{{ profile.researchgate }}">ResearchGate</a></li>
+      <li><a href="{{ '/cv/' | relative_url }}">CV</a></li>
+    </ul>
+    {% include academic-metrics.html %}
+  </aside>
+
+  <div class="academic-main">
+    <nav class="academic-section-nav" aria-label="On this page">
+      <a href="#about-me">About</a>
+      <a href="#news">News</a>
+      <a href="#selected-publications">Publications</a>
+      <a href="#education">Education</a>
+      <a href="#resources">Code</a>
+    </nav>
+    <article class="page__content">
+      {{ content }}
+    </article>
+  </div>
+</main>
