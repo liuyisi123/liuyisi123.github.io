@@ -127,11 +127,15 @@ def main() -> int:
     primary = {
         "name": scraped["name"],
         "scholar_id": SCHOLAR_ID,
-        "updated": datetime.now(timezone.utc).date().isoformat(),
         "citedby": scraped["citedby"],
         "hindex": scraped["hindex"],
         "i10index": scraped["i10index"],
     }
+    previous = json.loads(PRIMARY_OUTPUT.read_text(encoding="utf-8")) if PRIMARY_OUTPUT.exists() else {}
+    if previous.get("updated") and all(previous.get(key) == value for key, value in primary.items()):
+        primary = previous
+    else:
+        primary["updated"] = datetime.now(timezone.utc).date().isoformat()
     legacy = {
         "citations": primary["citedby"],
         "hIndex": primary["hindex"],
