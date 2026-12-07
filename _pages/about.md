@@ -33,19 +33,28 @@ To date, I have published research papers as first author, co-first author, or c
     var container = document.querySelector('.scholar-profile[data-metrics-src]');
     if (!container || !window.fetch) return;
 
-    fetch(container.getAttribute('data-metrics-src'), { cache: 'no-store' })
-      .then(function (response) { return response.ok ? response.json() : null; })
+    function loadMetrics(url) {
+      return fetch(url, { cache: 'no-store' }).then(function (response) {
+        if (!response.ok) throw new Error('Could not load Google Scholar metrics');
+        return response.json();
+      });
+    }
+
+    // Workflow commits do not trigger a branch-based GitHub Pages rebuild.
+    var latestMetrics = 'https://raw.githubusercontent.com/liuyisi123/liuyisi123.github.io/master/google-scholar-stats/gs_data.json';
+    loadMetrics(latestMetrics)
+      .catch(function () { return loadMetrics(container.getAttribute('data-metrics-src')); })
       .then(function (metrics) {
         if (!metrics) return;
         var citations = container.querySelector('[data-scholar-citations]');
         var hindex = container.querySelector('[data-scholar-hindex]');
         var i10 = container.querySelector('[data-scholar-i10]');
-        var citedby = metrics.citedby || metrics.citations;
-        var hIndexValue = metrics.hindex || metrics.hIndex;
-        var i10Value = metrics.i10index || metrics.i10Index;
-        if (citations && citedby) citations.textContent = 'Citations: ' + citedby;
-        if (hindex && hIndexValue) hindex.textContent = 'h-index: ' + hIndexValue;
-        if (i10 && i10Value) {
+        var citedby = metrics.citedby ?? metrics.citations;
+        var hIndexValue = metrics.hindex ?? metrics.hIndex;
+        var i10Value = metrics.i10index ?? metrics.i10Index;
+        if (citations && citedby != null) citations.textContent = 'Citations: ' + citedby;
+        if (hindex && hIndexValue != null) hindex.textContent = 'h-index: ' + hIndexValue;
+        if (i10 && i10Value != null) {
           i10.textContent = 'i10-index: ' + i10Value;
           i10.hidden = false;
         }

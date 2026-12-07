@@ -31,14 +31,7 @@ SCHOLAR_ID = os.environ.get("GOOGLE_SCHOLAR_ID", "IU9omVgAAAAJ")
 SCHOLAR_URL = f"https://scholar.google.com/citations?user={SCHOLAR_ID}&hl=en"
 PRIMARY_OUTPUT = Path("google-scholar-stats/gs_data.json")
 LEGACY_OUTPUT = Path("assets/data/scholar-metrics.json")
-FALLBACK = {
-    "name": "Jian Liu",
-    "scholar_id": SCHOLAR_ID,
-    "updated": "",
-    "citedby": "400+",
-    "hindex": 10,
-    "i10index": "",
-}
+DEFAULT_NAME = "Jian Liu"
 
 
 def fetch_profile() -> str:
@@ -78,14 +71,16 @@ def parse_metrics(html: str) -> dict[str, int | str]:
             label = cells[0].get_text(strip=True).lower()
             value = cells[1].get_text(strip=True)
             digits = re.sub(r"[^\d]", "", value)
-            parsed = int(digits) if digits else 0
+            if not digits:
+                continue
+            parsed = int(digits)
             if "citation" in label:
                 metrics["citedby"] = parsed
             elif "h-index" in label:
                 metrics["hindex"] = parsed
             elif "i10-index" in label:
                 metrics["i10index"] = parsed
-        name = name_tag.get_text(strip=True) if name_tag else FALLBACK["name"]
+        name = name_tag.get_text(strip=True) if name_tag else DEFAULT_NAME
     else:
         name_match = re.search(r'<div id="gsc_prf_in">([^<]+)</div>', html)
         rows = re.findall(
@@ -97,7 +92,9 @@ def parse_metrics(html: str) -> dict[str, int | str]:
         )
         for label, value in rows:
             digits = re.sub(r"[^\d]", "", value)
-            parsed = int(digits) if digits else 0
+            if not digits:
+                continue
+            parsed = int(digits)
             key = label.lower()
             if key == "citations":
                 metrics["citedby"] = parsed
@@ -105,33 +102,14 @@ def parse_metrics(html: str) -> dict[str, int | str]:
                 metrics["hindex"] = parsed
             elif key == "i10-index":
                 metrics["i10index"] = parsed
-        name = name_match.group(1).strip() if name_match else FALLBACK["name"]
+        name = name_match.group(1).strip() if name_match else DEFAULT_NAME
 
-    if not metrics:
-        raise RuntimeError("Failed to parse Google Scholar statistics table.")
+    missing = {"citedby", "hindex", "i10index"} - metrics.keys()
+    if missing:
+        raise RuntimeError(f"Missing Google Scholar metrics: {', '.join(sorted(missing))}.")
 
     metrics["name"] = name
     return metrics
-
-
-def read_existing() -> dict[str, int | str]:
-    for path in (PRIMARY_OUTPUT, LEGACY_OUTPUT):
-        if not path.exists():
-            continue
-        try:
-            with path.open("r", encoding="utf-8") as handle:
-                data = json.load(handle)
-            return {
-                "name": str(data.get("name") or FALLBACK["name"]),
-                "scholar_id": str(data.get("scholar_id") or SCHOLAR_ID),
-                "updated": str(data.get("updated") or ""),
-                "citedby": data.get("citedby") or data.get("citations") or FALLBACK["citedby"],
-                "hindex": data.get("hindex") or data.get("hIndex") or FALLBACK["hindex"],
-                "i10index": data.get("i10index") or data.get("i10Index") or FALLBACK["i10index"],
-            }
-        except (OSError, json.JSONDecodeError):
-            continue
-    return FALLBACK.copy()
 
 
 def write_json(path: Path, data: dict[str, int | str]) -> None:
@@ -140,22 +118,19 @@ def write_json(path: Path, data: dict[str, int | str]) -> None:
 
 
 def main() -> int:
-    existing = read_existing()
     try:
         scraped = parse_metrics(fetch_profile())
-        updated = datetime.now(timezone.utc).date().isoformat()
     except REFRESH_ERRORS as exc:
         print(f"Could not refresh Google Scholar metrics: {exc}", file=sys.stderr)
-        scraped = {}
-        updated = str(existing.get("updated") or "")
+        return 1
 
     primary = {
-        "name": scraped.get("name") or existing["name"],
+        "name": scraped["name"],
         "scholar_id": SCHOLAR_ID,
-        "updated": updated,
-        "citedby": scraped.get("citedby") or existing["citedby"],
-        "hindex": scraped.get("hindex") or existing["hindex"],
-        "i10index": scraped.get("i10index") or existing["i10index"],
+        "updated": datetime.now(timezone.utc).date().isoformat(),
+        "citedby": scraped["citedby"],
+        "hindex": scraped["hindex"],
+        "i10index": scraped["i10index"],
     }
     legacy = {
         "citations": primary["citedby"],
