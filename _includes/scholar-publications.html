@@ -1,0 +1,49 @@
+<details class="scholar-publications" id="scholar-publications">
+  <summary><i class="ai ai-google-scholar" aria-hidden="true"></i> Google Scholar publications <span data-scholar-count></span></summary>
+  <p class="archive-detail" data-scholar-status>Synced publications will appear here after the first successful update.</p>
+  <ol class="scholar-publications__list" data-scholar-articles></ol>
+  <p><a href="{{ site.author.googlescholar | escape }}">View Google Scholar profile</a></p>
+</details>
+<script>
+  (() => {
+    const panel = document.getElementById('scholar-publications');
+    const load = async (url) => {
+      const response = await fetch(url);
+      if (!response.ok) throw new Error('Publication data unavailable');
+      const data = await response.json();
+      if (!Array.isArray(data.articles) || !data.articles.length) throw new Error('Publication data incomplete');
+      return data;
+    };
+    const source = 'https://raw.githubusercontent.com/{{ site.repository }}/master/google-scholar-stats/articles.json';
+    const render = async () => {
+      const data = await load(source).catch(() => load({{ '/google-scholar-stats/articles.json' | relative_url | jsonify }}));
+      const list = panel.querySelector('[data-scholar-articles]');
+      for (const article of data.articles) {
+        const item = document.createElement('li');
+        const title = document.createElement('a');
+        title.href = article.url;
+        title.textContent = article.title;
+        item.append(title);
+        const references = Number.isInteger(article.cited_by) ? 'Citations: ' + article.cited_by.toLocaleString('en-US') : '';
+        for (const line of [article.authors, article.publication || article.year, references]) {
+          if (line) {
+            const meta = document.createElement('div');
+            meta.textContent = line;
+            item.append(meta);
+          }
+        }
+        list.append(item);
+      }
+      panel.querySelector('[data-scholar-count]').textContent = '(' + data.articles.length + ')';
+      panel.querySelector('[data-scholar-status]').textContent = data.updated ? 'Last changed ' + data.updated : '';
+    };
+    const open = () => {
+      if (!panel.open) return;
+      panel.removeEventListener('toggle', open);
+      render().catch(() => {
+        panel.addEventListener('toggle', open);
+      });
+    };
+    panel.addEventListener('toggle', open);
+  })();
+</script>
