@@ -7,14 +7,14 @@ layout: default
     <img class="academic-profile__photo" src="{{ profile.avatar | prepend: '/images/' | relative_url }}" alt="{{ profile.name }}" width="176" height="176">
     <h1>{{ profile.name }} <span lang="zh-Hans">刘建</span></h1>
     <p>Postdoctoral Fellow<br><a href="https://www.cuhk.edu.hk/">The Chinese University of Hong Kong</a></p>
-    <p class="academic-profile__location">{{ profile.location }}</p>
+    <p class="academic-profile__location"><i class="fas fa-location-dot" aria-hidden="true"></i> {{ profile.location }}</p>
     <ul class="academic-profile__links">
-      <li><a href="mailto:{{ profile.email }}">Email</a></li>
-      <li><a href="{{ profile.googlescholar | escape }}">Google Scholar</a></li>
-      <li><a href="{{ profile.orcid | replace: 'http:', 'https:' }}">ORCID</a></li>
-      <li><a href="https://github.com/{{ profile.github }}">GitHub</a></li>
-      <li><a href="{{ profile.researchgate }}">ResearchGate</a></li>
-      <li><a href="{{ '/cv/' | relative_url }}">CV</a></li>
+      <li><a href="mailto:{{ profile.email }}"><i class="fas fa-envelope" aria-hidden="true"></i> Email</a></li>
+      <li><a href="{{ profile.googlescholar | escape }}"><i class="ai ai-google-scholar" aria-hidden="true"></i> Google Scholar</a></li>
+      <li><a href="{{ profile.orcid | replace: 'http:', 'https:' }}"><i class="ai ai-orcid" aria-hidden="true"></i> ORCID</a></li>
+      <li><a href="https://github.com/{{ profile.github }}"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a></li>
+      <li><a href="{{ profile.researchgate }}"><i class="fab fa-researchgate" aria-hidden="true"></i> ResearchGate</a></li>
+      <li><a href="{{ '/cv/' | relative_url }}"><i class="fas fa-file-lines" aria-hidden="true"></i> CV</a></li>
     </ul>
     {% include academic-metrics.html %}
   </aside>

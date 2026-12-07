@@ -9,7 +9,7 @@ redirect_from:
   - /main.html
 ---
 
-## About Me
+## <span aria-hidden="true">🧭</span> About Me {#about-me}
 
 <div class="about-summary" markdown="1">
 
@@ -21,7 +21,7 @@ To date, I have published research papers as first author, co-first author, or c
 
 </div>
 
-## Research Interests
+## <span aria-hidden="true">🔬</span> Research Interests {#research-interests}
 
 <div class="interest-list">
   <span>General medical AI and interpretable healthcare systems</span>
@@ -30,7 +30,7 @@ To date, I have published research papers as first author, co-first author, or c
   <span>Edge intelligence, model compression, and healthcare IoT deployment</span>
 </div>
 
-## News
+## <span aria-hidden="true">📰</span> News {#news}
 
 - **Jul. 2026**: Our work *Why Specialist Models Still Matter: A Heterogeneous Multi-Agent Paradigm for Medical Artificial Intelligence* was accepted by *ICML 2026*.
 - **Jun. 2026**: *Thinking like Clinicians: Ranking-based Multi-instance Learning for PPG-based Hemodynamic Fluctuation Detection* was published in *Pattern Recognition*.
@@ -56,7 +56,7 @@ To date, I have published research papers as first author, co-first author, or c
   </ul>
 </details>
 
-## Selected Publications
+## <span aria-hidden="true">📘</span> Selected Publications {#selected-publications}
 
 <div class="publication-theme">
   <h3>General Medical AI and Interpretable Healthcare</h3>
@@ -225,7 +225,7 @@ Qihan Hu, Daomiao Wang, Hong Wu, **Jian Liu**, and Cuiwei Yang.<br>
 
 <p class="publication-cta"><a href="/publications/">Full publication list</a></p>
 
-## Education
+## <span aria-hidden="true">🎓</span> Education {#education}
 
 <div class="education-timeline">
   <div>
@@ -242,7 +242,7 @@ Qihan Hu, Daomiao Wang, Hong Wu, **Jian Liu**, and Cuiwei Yang.<br>
   </div>
 </div>
 
-## Honors and Awards
+## <span aria-hidden="true">🏅</span> Honors and Awards {#honors-and-awards}
 
 <ul class="awards-list">
   <li><time>2025</time> Fudan University Titled Scholarship, sole recipient in school.</li>
@@ -256,7 +256,7 @@ Qihan Hu, Daomiao Wang, Hong Wu, **Jian Liu**, and Cuiwei Yang.<br>
   <li><time>2016-2018</time> Outstanding Student / Class Leader, Yanshan University.</li>
 </ul>
 
-## Resources
+## <span aria-hidden="true">🔗</span> Resources {#resources}
 
 <div class="resource-grid">
   <a class="resource-card" href="https://github.com/liuyisi123/LSMOE"><strong>LSMOE</strong><span>Time-series multitask learning and personalized hemodynamic parameter estimation.</span></a>
@@ -264,11 +264,11 @@ Qihan Hu, Daomiao Wang, Hong Wu, **Jian Liu**, and Cuiwei Yang.<br>
   <a class="resource-card" href="https://github.com/liuyisi123/FACT-Net"><strong>FACT-Net</strong><span>ABP signal reconstruction with source code and circuit materials.</span></a>
 </div>
 
-## Teaching Experience
+## <span aria-hidden="true">📚</span> Teaching Experience {#teaching-experience}
 
 - **Autumn 2023**: Teaching assistant, *Medical Electronic Instrumentation*, chaired by Prof. Cuiwei Yang.
 
-## Contact Information
+## <span aria-hidden="true">📫</span> Contact Information {#contact-information}
 
 - **Email**: [jianliu@cuhk.edu.hk](mailto:jianliu@cuhk.edu.hk)
 - **Address**: The Chinese University of Hong Kong, Shatin, New Territories, Hong Kong SAR, China
