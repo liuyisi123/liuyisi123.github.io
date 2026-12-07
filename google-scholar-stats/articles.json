@@ -1,0 +1,294 @@
+{
+  "scholar_id": "IU9omVgAAAAJ",
+  "updated": "2026-12-07",
+  "articles": [
+    {
+      "id": "IU9omVgAAAAJ:vV6vV6tmYwMC",
+      "title": "The use of wearable ECG and PPG monitoring technology in the risk stratification management of intradialytic hypotension",
+      "authors": "Y Nie, Y Cai, Q Zhu, G Zhou, J Liu, W Xiang, C Huang, D Wang, G Zhong, ...",
+      "publication": "Biomedical Signal Processing and Control 123, 110366, 2026",
+      "year": "2026",
+      "cited_by": null,
+      "url": "https://scholar.google.com/citations?user=IU9omVgAAAAJ&view_op=view_citation&citation_for_view=IU9omVgAAAAJ%3AvV6vV6tmYwMC"
+    },
+    {
+      "id": "IU9omVgAAAAJ:70eg2SAEIzsC",
+      "title": "Knowledge-augmented Agentic AI for Mental Health Medication Information Seeking",
+      "authors": "H Yu, J Liu, W Wang, L Li, J Zhou, Z Xue, X Li, X Lin, Z Liang, Z Wu, S Ma, ...",
+      "publication": "arXiv preprint arXiv:2606.26205, 2026",
+      "year": "2026",
+      "cited_by": 1,
+      "url": "https://scholar.google.com/citations?user=IU9omVgAAAAJ&view_op=view_citation&citation_for_view=IU9omVgAAAAJ%3A70eg2SAEIzsC"
+    },
+    {
+      "id": "IU9omVgAAAAJ:35N4QoGY0k4C",
+      "title": "Why Specialist Models Still Matter: A Heterogeneous Multi-Agent Paradigm for Medical Artificial Intelligence",
+      "authors": "Y Wang, S Hu, J Liu, G Zhou, A Wang, C Yang",
+      "publication": "arXiv preprint arXiv:2605.29744, 2026",
+      "year": "2026",
+      "cited_by": 2,
+      "url": "https://scholar.google.com/citations?user=IU9omVgAAAAJ&view_op=view_citation&citation_for_view=IU9omVgAAAAJ%3A35N4QoGY0k4C"
+    },
+    {
+      "id": "IU9omVgAAAAJ:RYcK_YlVTxYC",
+      "title": "Edge-Intelligent cross-platform architecture for knowledge-intensive arterial blood pressure inference in distributed healthcare IoT networks",
+      "authors": "J Liu, S Hu, Y Wang, D Wang, C Yang",
+      "publication": "Expert Systems with Applications, 132477, 2026",
+      "year": "2026",
+      "cited_by": 1,
+      "url": "https://scholar.google.com/citations?user=IU9omVgAAAAJ&view_op=view_citation&citation_for_view=IU9omVgAAAAJ%3ARYcK_YlVTxYC"
+    },
+    {
+      "id": "IU9omVgAAAAJ:M3ejUd6NZC8C",
+      "title": "An ultra-efficient edge-based wearable system for real-time and remote blood pressure monitoring",
+      "authors": "W Xiang, J Liu, S Hu, H Zhang, C Huang, C Yang",
+      "publication": "Engineering Applications of Artificial Intelligence 166, 113603, 2026",
+      "year": "2026",
+      "cited_by": 4,
+      "url": "https://scholar.google.com/citations?user=IU9omVgAAAAJ&view_op=view_citation&citation_for_view=IU9omVgAAAAJ%3AM3ejUd6NZC8C"
+    },
+    {
+      "id": "IU9omVgAAAAJ:R3hNpaxXUhUC",
+      "title": "ECG-AuxNet: A Dual-Branch Spatial-Temporal Feature Fusion Framework with Auxiliary Learning for Enhanced Cardiac Disease Diagnosis",
+      "authors": "R Shen, Y Wang, C Cao, S Hu, J Liu, H Wang, G Zhong, C Yang",
+      "publication": "IEEE Journal of Biomedical and Health Informatics, 2026",
+      "year": "2026",
+      "cited_by": 1,
+      "url": "https://scholar.google.com/citations?user=IU9omVgAAAAJ&view_op=view_citation&citation_for_view=IU9omVgAAAAJ%3AR3hNpaxXUhUC"
+    },
+    {
+      "id": "IU9omVgAAAAJ:TQgYirikUcIC",
+      "title": "Exploring an adaptive framework for accurate personalized cuff-less blood pressure tracking",
+      "authors": "Y Li, X Zhang, L Ling, J Liu, M Zhao, C Yang, J Pan, C Liu, H Li, W Wang, ...",
+      "publication": "IEEE Transactions on Instrumentation and Measurement, 2026",
+      "year": "2026",
+      "cited_by": 6,
+      "url": "https://scholar.google.com/citations?user=IU9omVgAAAAJ&view_op=view_citation&citation_for_view=IU9omVgAAAAJ%3ATQgYirikUcIC"
+    },
+    {
+      "id": "IU9omVgAAAAJ:ULOm3_A8WrAC",
+      "title": "Exploring multi-source information fusion for cuff-less blood pressure measurement based on wearable watch-type device",
+      "authors": "Y Li, L Ling, Z Xiao, J Liu, C Yang, J Pan, C Liu, H Li, Y Zhou, C Sui, J Li, ...",
+      "publication": "Biomedical Signal Processing and Control 112, 108695, 2026",
+      "year": "2026",
+      "cited_by": 3,
+      "url": "https://scholar.google.com/citations?user=IU9omVgAAAAJ&view_op=view_citation&citation_for_view=IU9omVgAAAAJ%3AULOm3_A8WrAC"
+    },
+    {
+      "id": "IU9omVgAAAAJ:qxL8FJ1GzNcC",
+      "title": "Thinking like clinicians: Ranking-based multi-instance learning for PPG-based hemodynamic fluctuation detection",
+      "authors": "D Wang, Q Hu, X Xing, H Wu, J Liu, X Fu, C Yang",
+      "publication": "Pattern Recognition, 112981, 2025",
+      "year": "2025",
+      "cited_by": 6,
+      "url": "https://scholar.google.com/citations?user=IU9omVgAAAAJ&view_op=view_citation&citation_for_view=IU9omVgAAAAJ%3AqxL8FJ1GzNcC"
+    },
+    {
+      "id": "IU9omVgAAAAJ:_kc_bZDykSQC",
+      "title": "Bridging the gap between computer vision and bioelectrical signal analysis",
+      "authors": "Y Wang, S Hu, J Liu, A Wang, G Zhou, C Yang",
+      "publication": "Information Fusion, 104047, 2025",
+      "year": "2025",
+      "cited_by": 4,
+      "url": "https://scholar.google.com/citations?user=IU9omVgAAAAJ&view_op=view_citation&citation_for_view=IU9omVgAAAAJ%3A_kc_bZDykSQC"
+    },
+    {
+      "id": "IU9omVgAAAAJ:8k81kl-MbHgC",
+      "title": "XSleepFusion: A dual-stage information bottleneck fusion framework for interpretable multimodal sleep analysis",
+      "authors": "S Hu, Y Wang, J Liu, C Yang",
+      "publication": "Information Fusion 123, 103275, 2025",
+      "year": "2025",
+      "cited_by": 13,
+      "url": "https://scholar.google.com/citations?user=IU9omVgAAAAJ&view_op=view_citation&citation_for_view=IU9omVgAAAAJ%3A8k81kl-MbHgC"
+    },
+    {
+      "id": "IU9omVgAAAAJ:Zph67rFs4hoC",
+      "title": "Unleashing the Power of Pretrained Transformer for Dense Prediction in Physiological Signals",
+      "authors": "Q Hu, D Wang, H Wu, J Liu, C Yang",
+      "publication": "IEEE Journal of Biomedical and Health Informatics, 2025",
+      "year": "2025",
+      "cited_by": 5,
+      "url": "https://scholar.google.com/citations?user=IU9omVgAAAAJ&view_op=view_citation&citation_for_view=IU9omVgAAAAJ%3AZph67rFs4hoC"
+    },
+    {
+      "id": "IU9omVgAAAAJ:KlAtU1dfN6UC",
+      "title": "Transparent artificial intelligence-enabled interpretable and interactive sleep apnea assessment across flexible monitoring scenarios",
+      "authors": "S Hu, J Liu, Y Wang, C Fu, J Zhu, H Yu, C Yang",
+      "publication": "Nature Communications 16 (1), 7548, 2025",
+      "year": "2025",
+      "cited_by": 31,
+      "url": "https://scholar.google.com/citations?user=IU9omVgAAAAJ&view_op=view_citation&citation_for_view=IU9omVgAAAAJ%3AKlAtU1dfN6UC"
+    },
+    {
+      "id": "IU9omVgAAAAJ:YOwf2qJgpHMC",
+      "title": "VAM: A Parallel Cross-Modal Hybrid Network for Accurate and Interpretable Vascular Age Estimation from PPG",
+      "authors": "J Liu, S Hu, Y Wang, C Yang",
+      "publication": "2025 47th Annual International Conference of the IEEE Engineering in …, 2025",
+      "year": "2025",
+      "cited_by": null,
+      "url": "https://scholar.google.com/citations?user=IU9omVgAAAAJ&view_op=view_citation&citation_for_view=IU9omVgAAAAJ%3AYOwf2qJgpHMC"
+    },
+    {
+      "id": "IU9omVgAAAAJ:MXK_kJrjxJIC",
+      "title": "A Dual-focus cloud–edge collaborative framework in multitask hemodynamic parameter cross-scale analysis: The equilibrium of clinical performance and efficiency",
+      "authors": "J Liu, S Hu, Y Wang, W Xiang, C Yang",
+      "publication": "IEEE Internet of Things Journal 12 (17), 35875-35889, 2025",
+      "year": "2025",
+      "cited_by": 5,
+      "url": "https://scholar.google.com/citations?user=IU9omVgAAAAJ&view_op=view_citation&citation_for_view=IU9omVgAAAAJ%3AMXK_kJrjxJIC"
+    },
+    {
+      "id": "IU9omVgAAAAJ:0EnyYjriUFMC",
+      "title": "PULSE: A personalized physiological signal analysis framework via unsupervised domain adaptation and self-adaptive learning",
+      "authors": "Y Wang, S Hu, J Liu, A Wang, G Zhou, C Yang",
+      "publication": "Expert Systems with Applications 278, 127317, 2025",
+      "year": "2025",
+      "cited_by": 6,
+      "url": "https://scholar.google.com/citations?user=IU9omVgAAAAJ&view_op=view_citation&citation_for_view=IU9omVgAAAAJ%3A0EnyYjriUFMC"
+    },
+    {
+      "id": "IU9omVgAAAAJ:Se3iqnhoufwC",
+      "title": "LEAF-Net: A real-time fine-grained quality assessment system for physiological signals using lightweight evolutionary attention fusion",
+      "authors": "J Liu, S Hu, Y Wang, Q Hu, D Wang, W Xiang, X Feng, C Yang",
+      "publication": "Expert Systems with Applications 274, 126995, 2025",
+      "year": "2025",
+      "cited_by": 12,
+      "url": "https://scholar.google.com/citations?user=IU9omVgAAAAJ&view_op=view_citation&citation_for_view=IU9omVgAAAAJ%3ASe3iqnhoufwC"
+    },
+    {
+      "id": "IU9omVgAAAAJ:roLk4NBRz8UC",
+      "title": "Preventing troublesome variability in clinical blood pressure measurement",
+      "authors": "C Liu, J Liu, J Li, A Murray",
+      "publication": "Journal of Human Hypertension 39 (1), 72-77, 2025",
+      "year": "2025",
+      "cited_by": 2,
+      "url": "https://scholar.google.com/citations?user=IU9omVgAAAAJ&view_op=view_citation&citation_for_view=IU9omVgAAAAJ%3AroLk4NBRz8UC"
+    },
+    {
+      "id": "IU9omVgAAAAJ:_FxGoFyzp5QC",
+      "title": "Efficient multi-view fusion and flexible adaptation to view missing in cardiovascular system signals",
+      "authors": "Q Hu, D Wang, H Wu, J Liu, C Yang",
+      "publication": "Neural Networks 181, 106760, 2025",
+      "year": "2025",
+      "cited_by": 9,
+      "url": "https://scholar.google.com/citations?user=IU9omVgAAAAJ&view_op=view_citation&citation_for_view=IU9omVgAAAAJ%3A_FxGoFyzp5QC"
+    },
+    {
+      "id": "IU9omVgAAAAJ:ufrVoPGSRksC",
+      "title": "IPCT-Net: Parallel information bottleneck modality fusion network for obstructive sleep apnea diagnosis",
+      "authors": "S Hu, Y Wang, J Liu, Z Cui, C Yang, Z Yao, J Ge",
+      "publication": "Neural Networks 181, 106836, 2025",
+      "year": "2025",
+      "cited_by": 20,
+      "url": "https://scholar.google.com/citations?user=IU9omVgAAAAJ&view_op=view_citation&citation_for_view=IU9omVgAAAAJ%3AufrVoPGSRksC"
+    },
+    {
+      "id": "IU9omVgAAAAJ:LkGwnXOMwfcC",
+      "title": "Personalized blood pressure estimation using multiview fusion information of wearable physiological signals and transfer learning",
+      "authors": "J Liu, S Hu, Y Wang, W Xiang, Q Hu, C Yang",
+      "publication": "Applied Soft Computing 167, 112390, 2024",
+      "year": "2024",
+      "cited_by": 18,
+      "url": "https://scholar.google.com/citations?user=IU9omVgAAAAJ&view_op=view_citation&citation_for_view=IU9omVgAAAAJ%3ALkGwnXOMwfcC"
+    },
+    {
+      "id": "IU9omVgAAAAJ:3fE2CSJIrl8C",
+      "title": "An IoMT-driven framework for precision cardiovascular assessment incorporating multiscale perspectives and microfiber Bragg grating",
+      "authors": "J Liu, H Zhu, W Xiang, S Hu, Q Hu, D Wang, H Yang, Z Mao, F Xu, C Yang",
+      "publication": "IEEE Internet of Things Journal 12 (4), 4050-4064, 2024",
+      "year": "2024",
+      "cited_by": 11,
+      "url": "https://scholar.google.com/citations?user=IU9omVgAAAAJ&view_op=view_citation&citation_for_view=IU9omVgAAAAJ%3A3fE2CSJIrl8C"
+    },
+    {
+      "id": "IU9omVgAAAAJ:lSLTfruPkqcC",
+      "title": "Amplitude-Phase Fusion for Enhanced Electrocardiogram Morphological Analysis",
+      "authors": "S Hu, Y Wang, J Liu, J Lin, S Qin, Z Nie, Z Yao, W Cai, C Yang",
+      "publication": "arXiv preprint arXiv:2404.09729, 2024",
+      "year": "2024",
+      "cited_by": 1,
+      "url": "https://scholar.google.com/citations?user=IU9omVgAAAAJ&view_op=view_citation&citation_for_view=IU9omVgAAAAJ%3AlSLTfruPkqcC"
+    },
+    {
+      "id": "IU9omVgAAAAJ:Y0pCki6q_DkC",
+      "title": "A multi-module algorithm for heartbeat classification based on unsupervised learning and adaptive feature transfer",
+      "authors": "Y Wang, S Hu, J Liu, G Zhong, C Yang",
+      "publication": "Computers in Biology and Medicine 170, 108072, 2024",
+      "year": "2024",
+      "cited_by": 9,
+      "url": "https://scholar.google.com/citations?user=IU9omVgAAAAJ&view_op=view_citation&citation_for_view=IU9omVgAAAAJ%3AY0pCki6q_DkC"
+    },
+    {
+      "id": "IU9omVgAAAAJ:kNdYIx-mwKoC",
+      "title": "A lightweight hybrid model using multiscale Markov transition field for real-time quality assessment of photoplethysmography signals",
+      "authors": "J Liu, S Hu, Y Wang, Q Hu, D Wang, C Yang",
+      "publication": "IEEE Journal of Biomedical and Health Informatics 28 (2), 1078-1088, 2023",
+      "year": "2023",
+      "cited_by": 23,
+      "url": "https://scholar.google.com/citations?user=IU9omVgAAAAJ&view_op=view_citation&citation_for_view=IU9omVgAAAAJ%3AkNdYIx-mwKoC"
+    },
+    {
+      "id": "IU9omVgAAAAJ:UeHWp8X0CEIC",
+      "title": "Personalized transfer learning for single-lead ecg-based sleep apnea detection: exploring the label mapping length and transfer strategy using hybrid transformer model",
+      "authors": "S Hu, Y Wang, J Liu, C Yang",
+      "publication": "IEEE Transactions on Instrumentation and Measurement 72, 1-15, 2023",
+      "year": "2023",
+      "cited_by": 36,
+      "url": "https://scholar.google.com/citations?user=IU9omVgAAAAJ&view_op=view_citation&citation_for_view=IU9omVgAAAAJ%3AUeHWp8X0CEIC"
+    },
+    {
+      "id": "IU9omVgAAAAJ:qjMakFHDy7sC",
+      "title": "A novel interpretable feature set optimization method in blood pressure estimation using photoplethysmography signals",
+      "authors": "J Liu, SC Hu, Z Xiao, Q Hu, D Wang, CW Yang",
+      "publication": "Biomedical Signal Processing and Control 86, 105184, 2023",
+      "year": "2023",
+      "cited_by": 27,
+      "url": "https://scholar.google.com/citations?user=IU9omVgAAAAJ&view_op=view_citation&citation_for_view=IU9omVgAAAAJ%3AqjMakFHDy7sC"
+    },
+    {
+      "id": "IU9omVgAAAAJ:IjCSPb-OGe4C",
+      "title": "Semi-supervised learning for low-cost personalized obstructive sleep apnea detection using unsupervised deep learning and single-lead electrocardiogram",
+      "authors": "S Hu, Y Wang, J Liu, C Yang, A Wang, K Li, W Liu",
+      "publication": "IEEE journal of biomedical and health informatics 27 (11), 5281-5292, 2023",
+      "year": "2023",
+      "cited_by": 46,
+      "url": "https://scholar.google.com/citations?user=IU9omVgAAAAJ&view_op=view_citation&citation_for_view=IU9omVgAAAAJ%3AIjCSPb-OGe4C"
+    },
+    {
+      "id": "IU9omVgAAAAJ:9yKSN-GCB0IC",
+      "title": "Exploring the applicability of transfer learning and feature engineering in epilepsy prediction using hybrid transformer model",
+      "authors": "S Hu, J Liu, R Yang, YN Wang, A Wang, K Li, W Liu, C Yang",
+      "publication": "IEEE Transactions on Neural Systems and Rehabilitation Engineering 31, 1321-1332, 2023",
+      "year": "2023",
+      "cited_by": 107,
+      "url": "https://scholar.google.com/citations?user=IU9omVgAAAAJ&view_op=view_citation&citation_for_view=IU9omVgAAAAJ%3A9yKSN-GCB0IC"
+    },
+    {
+      "id": "IU9omVgAAAAJ:5nxA0vEk-isC",
+      "title": "Sources of automatic office blood pressure measurement error: a systematic review",
+      "authors": "J Liu, Y Li, J Li, D Zheng, C Liu",
+      "publication": "Physiological measurement 43 (9), 09TR02, 2022",
+      "year": "2022",
+      "cited_by": 37,
+      "url": "https://scholar.google.com/citations?user=IU9omVgAAAAJ&view_op=view_citation&citation_for_view=IU9omVgAAAAJ%3A5nxA0vEk-isC"
+    },
+    {
+      "id": "IU9omVgAAAAJ:u5HHmVD_uO8C",
+      "title": "Influence of finger movement on the stability of the oscillometric pulse waveform for blood pressure measurement",
+      "authors": "J Liu, A Murray, J Li, C Liu",
+      "publication": "2021 Computing in Cardiology (CinC) 48, 1-4, 2021",
+      "year": "2021",
+      "cited_by": 3,
+      "url": "https://scholar.google.com/citations?user=IU9omVgAAAAJ&view_op=view_citation&citation_for_view=IU9omVgAAAAJ%3Au5HHmVD_uO8C"
+    },
+    {
+      "id": "IU9omVgAAAAJ:u-x6o8ySG0sC",
+      "title": "Variations of time irreversibility of heart rate variability under normobaric hypoxic exposure",
+      "authors": "Y Li, J Li, J Liu, Y Xue, Z Cao, C Liu",
+      "publication": "Frontiers in Physiology 12, 607356, 2021",
+      "year": "2021",
+      "cited_by": 11,
+      "url": "https://scholar.google.com/citations?user=IU9omVgAAAAJ&view_op=view_citation&citation_for_view=IU9omVgAAAAJ%3Au-x6o8ySG0sC"
+    }
+  ]
+}
