@@ -1,6 +1,6 @@
 {
   "scholar_id": "IU9omVgAAAAJ",
-  "updated": "2026-12-11",
+  "updated": "2026-12-15",
   "articles": [
     {
       "id": "IU9omVgAAAAJ:vV6vV6tmYwMC",
@@ -21,6 +21,15 @@
       "url": "https://scholar.google.com/citations?user=IU9omVgAAAAJ&view_op=view_citation&citation_for_view=IU9omVgAAAAJ%3A70eg2SAEIzsC"
     },
     {
+      "id": "IU9omVgAAAAJ:qxL8FJ1GzNcC",
+      "title": "Thinking like clinicians: Ranking-based multi-instance learning for PPG-based hemodynamic fluctuation detection",
+      "authors": "D Wang, Q Hu, X Xing, H Wu, J Liu, X Fu, C Yang",
+      "publication": "Pattern Recognition 174, 112981, 2026",
+      "year": "2026",
+      "cited_by": 6,
+      "url": "https://scholar.google.com/citations?user=IU9omVgAAAAJ&view_op=view_citation&citation_for_view=IU9omVgAAAAJ%3AqxL8FJ1GzNcC"
+    },
+    {
       "id": "IU9omVgAAAAJ:35N4QoGY0k4C",
       "title": "Why Specialist Models Still Matter: A Heterogeneous Multi-Agent Paradigm for Medical Artificial Intelligence",
       "authors": "Y Wang, S Hu, J Liu, G Zhou, A Wang, C Yang",
@@ -28,6 +37,15 @@
       "year": "2026",
       "cited_by": 3,
       "url": "https://scholar.google.com/citations?user=IU9omVgAAAAJ&view_op=view_citation&citation_for_view=IU9omVgAAAAJ%3A35N4QoGY0k4C"
+    },
+    {
+      "id": "IU9omVgAAAAJ:_kc_bZDykSQC",
+      "title": "Bridging the gap between computer vision and bioelectrical signal analysis",
+      "authors": "Y Wang, S Hu, J Liu, A Wang, G Zhou, C Yang",
+      "publication": "Information Fusion 129, 104047, 2026",
+      "year": "2026",
+      "cited_by": 4,
+      "url": "https://scholar.google.com/citations?user=IU9omVgAAAAJ&view_op=view_citation&citation_for_view=IU9omVgAAAAJ%3A_kc_bZDykSQC"
     },
     {
       "id": "IU9omVgAAAAJ:RYcK_YlVTxYC",
@@ -73,24 +91,6 @@
       "year": "2026",
       "cited_by": 3,
       "url": "https://scholar.google.com/citations?user=IU9omVgAAAAJ&view_op=view_citation&citation_for_view=IU9omVgAAAAJ%3AULOm3_A8WrAC"
-    },
-    {
-      "id": "IU9omVgAAAAJ:qxL8FJ1GzNcC",
-      "title": "Thinking like clinicians: Ranking-based multi-instance learning for PPG-based hemodynamic fluctuation detection",
-      "authors": "D Wang, Q Hu, X Xing, H Wu, J Liu, X Fu, C Yang",
-      "publication": "Pattern Recognition, 112981, 2025",
-      "year": "2025",
-      "cited_by": 6,
-      "url": "https://scholar.google.com/citations?user=IU9omVgAAAAJ&view_op=view_citation&citation_for_view=IU9omVgAAAAJ%3AqxL8FJ1GzNcC"
-    },
-    {
-      "id": "IU9omVgAAAAJ:_kc_bZDykSQC",
-      "title": "Bridging the gap between computer vision and bioelectrical signal analysis",
-      "authors": "Y Wang, S Hu, J Liu, A Wang, G Zhou, C Yang",
-      "publication": "Information Fusion, 104047, 2025",
-      "year": "2025",
-      "cited_by": 4,
-      "url": "https://scholar.google.com/citations?user=IU9omVgAAAAJ&view_op=view_citation&citation_for_view=IU9omVgAAAAJ%3A_kc_bZDykSQC"
     },
     {
       "id": "IU9omVgAAAAJ:8k81kl-MbHgC",
